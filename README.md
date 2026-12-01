@@ -1,4 +1,4 @@
-# HTML-4: (https://maksymilianwroblew-lang.github.io/)
+# HTML-4: (https://maksymilianwroblew-lang.github.io/bmis235-html-4/)
 **By:** Maks Wroblewski (maksymilianwroblew-lang)
 **Live site:** (https://maksymilianwroblew-lang.github.io/bmis235-html-4/home.html)
 
