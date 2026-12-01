@@ -1,6 +1,6 @@
-# HTML-4: YOUR SITE NAME
-**By:** YOUR NAME (YOUR-GU-USERNAME)
-**Live site:** YOUR LIVE LINK
+# HTML-4: (https://maksymilianwroblew-lang.github.io/)
+**By:** Maks Wroblewski (maksymilianwroblew-lang)
+**Live site:** (https://maksymilianwroblew-lang.github.io/bmis235-html-4/home.html)
 
 ## My path
 Path 1 · I made it by hand, I picked it because tattoos have been interesting to me recently, and I thought it would be a little unique, and the topic isn't talked about much.
